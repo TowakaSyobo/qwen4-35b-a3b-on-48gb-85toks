@@ -1,1 +1,13 @@
+# Real credentials must never be committed (see api.key.example)
+api.key
+*.key
 
+# Model weights are ~54 GB total; do NOT commit. Download from HuggingFace
+# and verify with the SHA256 values in MANIFEST.md / MANIFEST-EN.md / REPRODUCE.md / REPRODUCE-EN.md
+*.gguf
+
+# Python / OS noise
+__pycache__/
+*.pyc
+Thumbs.db
+Desktop.ini
