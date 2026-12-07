@@ -1,0 +1,162 @@
+{
+  "datetime": "2026-12-07 08:38:15",
+  "gpu": "NVIDIA RTX 6000 Ada Generation, 49140 MiB, 621.14",
+  "ram_gb": "n/a",
+  "model_id": "D:\\ModelsData\\text_encoders\\Qwen4\\Qwen4-35B-A3B-Heretic-Q6_K.gguf",
+  "label": "Qwen4-余量版",
+  "samples": 3,
+  "reasoning_effort": "off",
+  "temperature": 0,
+  "results": [
+    {
+      "case": "短问答",
+      "prompt_chars": 234,
+      "max_tokens": 128,
+      "ttft_s": 15.176,
+      "prompt_tps": 9.02,
+      "prompt_n": 134,
+      "gen_tps": 40.775,
+      "predicted_n": 128.0,
+      "draft_accept_pct": null,
+      "peak_vram_mib": 36092,
+      "raw": [
+        {
+          "ttft_s": 15.176,
+          "prompt_n": 134,
+          "prompt_ms": 14862.251,
+          "prompt_tps": 9.02,
+          "predicted_n": 128,
+          "predicted_ms": 8363.049,
+          "gen_tps": 15.19,
+          "draft_n": 0,
+          "draft_accepted": 0,
+          "total_s": 23.253
+        },
+        {
+          "ttft_s": 0.309,
+          "prompt_n": 4,
+          "prompt_ms": 192.928,
+          "prompt_tps": 20.73,
+          "predicted_n": 128,
+          "predicted_ms": 3330.366,
+          "gen_tps": 38.13,
+          "draft_n": 0,
+          "draft_accepted": 0,
+          "total_s": 3.548
+        },
+        {
+          "ttft_s": 0.234,
+          "prompt_n": 4,
+          "prompt_ms": 127.355,
+          "prompt_tps": 31.41,
+          "predicted_n": 128,
+          "predicted_ms": 2924.938,
+          "gen_tps": 43.42,
+          "draft_n": 0,
+          "draft_accepted": 0,
+          "total_s": 3.077
+        }
+      ]
+    },
+    {
+      "case": "中等任务",
+      "prompt_chars": 1634,
+      "max_tokens": 256,
+      "ttft_s": 6.377,
+      "prompt_tps": 123.57,
+      "prompt_n": 761,
+      "gen_tps": 56.475,
+      "predicted_n": 104.0,
+      "draft_accept_pct": null,
+      "peak_vram_mib": 36132,
+      "raw": [
+        {
+          "ttft_s": 6.377,
+          "prompt_n": 761,
+          "prompt_ms": 6158.27,
+          "prompt_tps": 123.57,
+          "predicted_n": 104,
+          "predicted_ms": 2767.951,
+          "gen_tps": 37.21,
+          "draft_n": 0,
+          "draft_accepted": 0,
+          "total_s": 9.03
+        },
+        {
+          "ttft_s": 0.222,
+          "prompt_n": 4,
+          "prompt_ms": 167.882,
+          "prompt_tps": 23.83,
+          "predicted_n": 104,
+          "predicted_ms": 2061.027,
+          "gen_tps": 49.98,
+          "draft_n": 0,
+          "draft_accepted": 0,
+          "total_s": 2.253
+        },
+        {
+          "ttft_s": 0.138,
+          "prompt_n": 4,
+          "prompt_ms": 87.335,
+          "prompt_tps": 45.8,
+          "predicted_n": 104,
+          "predicted_ms": 1635.716,
+          "gen_tps": 62.97,
+          "draft_n": 0,
+          "draft_accepted": 0,
+          "total_s": 1.744
+        }
+      ]
+    },
+    {
+      "case": "长上下文",
+      "prompt_chars": 10034,
+      "max_tokens": 128,
+      "ttft_s": 8.852,
+      "prompt_tps": 525.44,
+      "prompt_n": 4592,
+      "gen_tps": 67.21,
+      "predicted_n": 100.0,
+      "draft_accept_pct": null,
+      "peak_vram_mib": 36140,
+      "raw": [
+        {
+          "ttft_s": 8.852,
+          "prompt_n": 4592,
+          "prompt_ms": 8739.263,
+          "prompt_tps": 525.44,
+          "predicted_n": 100,
+          "predicted_ms": 1877.199,
+          "gen_tps": 52.74,
+          "draft_n": 0,
+          "draft_accepted": 0,
+          "total_s": 10.652
+        },
+        {
+          "ttft_s": 0.222,
+          "prompt_n": 4,
+          "prompt_ms": 131.445,
+          "prompt_tps": 30.43,
+          "predicted_n": 100,
+          "predicted_ms": 1477.363,
+          "gen_tps": 67.01,
+          "draft_n": 0,
+          "draft_accepted": 0,
+          "total_s": 1.641
+        },
+        {
+          "ttft_s": 0.188,
+          "prompt_n": 4,
+          "prompt_ms": 106.121,
+          "prompt_tps": 37.69,
+          "predicted_n": 100,
+          "predicted_ms": 1468.526,
+          "gen_tps": 67.41,
+          "draft_n": 0,
+          "draft_accepted": 0,
+          "total_s": 1.595
+        }
+      ]
+    }
+  ]
+}

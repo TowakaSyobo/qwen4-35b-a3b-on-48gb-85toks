@@ -1,0 +1,122 @@
+{
+ "mode": "hard",
+ "results": [
+  {
+   "id": "B1H",
+   "title": "L8 三元 Frobenius",
+   "expected": "86,48",
+   "ans": "86,48",
+   "ok": true,
+   "seconds": 226.5,
+   "prompt_tokens": 87,
+   "completion_tokens": 10835,
+   "finish_reason": "stop",
+   "content_tail": "| 46 | 99 | 61 | 23 | 76 | 38 |\n\n**Frobenius 数：**\n$$g=\\max_r w(r)-13=99-13=86$$\n\n（验证：$87=61+26,\\;88=23+65,\\;89=76+13,\\;90=38+52,\\;91=7\\cdot13,\\;92,\\;93=80+13,\\dots$ 均可表示；而 $86\\equiv 8$，类 8 的最小表示数是 99 > 86，故 86 不可表示。）\n\n**不可表示个数：** 每个剩余类中不可表示的个数恰为 $m_r=\\dfrac{w(r)-r}{13}$：\n\n$$0,7,6,3,5,4,1,3,7,4,1,5,2$$\n\n$$s=0+7+6+3+5+4+1+3+7+4+1+5+2=48$$\n\n（例如 $r=8$ 类：$8,21,34,47,60,73,86$ 共 7 个，最大即 86。）\n\nANS: 86,48",
+   "n_ans": 1
+  },
+  {
+   "id": "B1L",
+   "title": "L6 Frobenius 降难",
+   "expected": "38,21",
+   "ans": "38,21",
+   "ok": true,
+   "seconds": 65.4,
+   "prompt_tokens": 86,
+   "completion_tokens": 3799,
+   "finish_reason": "stop",
+   "content_tail": "，求用 11b+15c 能达到的最小值 M[r]，则该类中所有 ≥ M[r] 的数都可表示（再加上 7 的倍数）。\n\n- M[0]=0（0）\n- M[1]=15（11·2=22 更大）\n- M[2]=30（15·2）\n- M[3]=45（15·3）\n- M[4]=11\n- M[5]=26（11+15）\n- M[6]=41（11+15·2）\n\n于是各类中不可表示的正整数为：\n\n- r=1: 1, 8 → 2 个\n- r=2: 2, 9, 16, 23 → 4 个\n- r=3: 3, 10, 17, 24, 31, 38 → 6 个\n- r=4: 4 → 1 个\n- r=5: 5, 12, 19 → 3 个\n- r=6: 6, 13, 20, 27, 34 → 5 个\n- r=0: 0 个（7 的倍数均可）\n\n总计 2+4+6+1+3+5 = 21 个，最大者为 38。\n\nANS: 38,21",
+   "n_ans": 1
+  },
+  {
+   "id": "B2H",
+   "title": "L8 Markov 吸收期望",
+   "expected": "6713/975",
+   "ans": "6713/975",
+   "ok": true,
+   "seconds": 136.3,
+   "prompt_tokens": 98,
+   "completion_tokens": 7439,
+   "finish_reason": "stop",
+   "content_tail": "{25}+\\frac{98}{75}=\\frac{49}{15}$:\n\n$$e_H=\\frac{49/15}{13/25}=\\frac{245}{39}$$\n\n$$e_T=\\frac85+\\frac25\\cdot\\frac85\\cdot\\frac{245}{39}=\\frac85+\\frac{784}{195}=\\frac{1096}{195}$$\n\n$$e_\\varepsilon=1+p\\,e_H+q\\,e_T=1+\\frac{98}{39}+\\frac{1096}{325}=\\frac{975+2450+3288}{975}=\\frac{6713}{975}$$\n\n(Numerically $\\approx 6.885$; also HHTH wins with probability $\\tfrac{0.16}{0.52}\\approx 0.241$.)\n\nANS: 6713/975",
+   "n_ans": 1
+  },
+  {
+   "id": "B2L",
+   "title": "L6 Markov 降难",
+   "expected": "32/95",
+   "ans": "32/95",
+   "ok": true,
+   "seconds": 31.5,
+   "prompt_tokens": 85,
+   "completion_tokens": 1608,
+   "finish_reason": "stop",
+   "content_tail": "arrow a=c$；由 $b=qb+pd\\Rightarrow b=d=pa=pc$。\n\n代入 $c=p+qb$：\n\n$$\nc=p+qp\\,c\\;\\Rightarrow\\; c=\\frac{p}{1-pq}\n$$\n\n起点概率：\n\n$$\nP=pa+qb=pc+q(pc)=\\frac{p^2(1+q)}{1-pq}\n$$\n\n（校验：$p=q=\\tfrac12$ 时得 $\\tfrac12$，符合对称性。）\n\n## 代入数值\n\n$$\nP=\\frac{\\left(\\frac{2}{5}\\right)^2\\left(1+\\frac35\\right)}{1-\\frac{6}{25}}\n=\\frac{\\frac{4}{25}\\cdot\\frac85}{\\frac{19}{25}}\n=\\frac{32}{125}\\cdot\\frac{25}{19}=\\frac{32}{95}\n$$\n\nANS: 32/95",
+   "n_ans": 1
+  },
+  {
+   "id": "B3H",
+   "title": "L8 D_8 环形项链",
+   "expected": "87",
+   "ans": "87",
+   "ok": true,
+   "seconds": 431.8,
+   "prompt_tokens": 111,
+   "completion_tokens": 23884,
+   "finish_reason": "stop",
+   "content_tail": "推 3,7,17,41,99）；减无 R(13)、无 G(13)，加 1 → $99-13-13+1=74$（每个）\n* **4 个对边反射**：对称迫使 $c_0=c_1=B,\\;c_4=c_5=B$；余下 $c_2,c_3$ 须一 R 一 G → **2**（每个）\n\n## Burnside\n\n$$\\frac{1}{16}\\Big(1062+2\\cdot2+22+4\\cdot74+4\\cdot2\\Big)=\\frac{1062+4+22+296+8}{16}=\\frac{1392}{16}=87$$\n\n**交叉验证**：仅约束（不要求含 R、G）时不动点和为 $1155+4+14+35+396+28=1632$，得 $102$ 条项链；无 R（或无 G）者各 $\\frac{47+4+6+7+52+12}{16}=8$ 条，全 B 一条：$102-8-8+1=87$ ✔\n\nANS: 87",
+   "n_ans": 1
+  },
+  {
+   "id": "B3L",
+   "title": "L6 C_6 项链降难",
+   "expected": "38",
+   "ans": "38",
+   "ok": true,
+   "seconds": 68.4,
+   "prompt_tokens": 99,
+   "completion_tokens": 3414,
+   "finish_reason": "stop",
+   "content_tail": "的合法环。\n\n- $k=0$（$d=6$）：$199$\n- $k=1$（$d=1$）：单色重复，只有 BBBBBB 合法 → $1$\n- $k=5$（$d=1$）：同上 → $1$\n- $k=2,4$（$d=2$）：块 $XY$ 重复，相邻只有 $(X,Y)$，排除 RR、GG → $9-2=7$\n- $k=3$（$d=3$）：等价于 $C_3$ 的合法染色 → $\\operatorname{tr}(A^3)=3+3+7=13$\n\n## Burnside\n\n$$\\frac{199+1+1+7+7+13}{6}=\\frac{228}{6}=38$$\n\n**校验（按轨道大小）**：周期 1 的 1 个 → 1 轨；周期 2 的 6 个 → 3 轨；周期 3 的 12 个 → 4 轨；其余 $199-19=180$ 个真周期 6 → 30 轨。合计 $1+3+4+30=38$。\n\nANS: 38",
+   "n_ans": 1
+  },
+  {
+   "id": "B4H",
+   "title": "L8 非周期 Grundy",
+   "expected": "6,3",
+   "ans": "6,3",
+   "ok": true,
+   "seconds": 60.6,
+   "prompt_tokens": 144,
+   "completion_tokens": 3167,
+   "finish_reason": "stop",
+   "content_tail": "ANS: 6,3",
+   "n_ans": 1
+  },
+  {
+   "id": "B5H",
+   "title": "L8 改边界和积谜题",
+   "expected": "4,27",
+   "ans": "(未找到ANS)",
+   "ok": false,
+   "seconds": 584.2,
+   "prompt_tokens": 117,
+   "completion_tokens": 32768,
+   "finish_reason": "length",
+   "content_tail": "",
+   "n_ans": 0
+  },
+  {
+   "id": "B6H",
+   "title": "L7 14 行财务审计",
+   "expected": "USD 5550 / EUR 600 / TX-05,08,09,11",
+   "ans": "USD 5550 / EUR 600 / TX-05,TX-08,TX-09,TX-11",
+   "ok": true,
+   "seconds": 27.8,
+   "prompt_tokens": 592,
+   "completion_tokens": 1142,
+   "finish_reason": "stop",
+   "content_tail": "（2026-02-11），保留首条，剔除第二条 |\n| 非法日期 | TX-08 | 2026 非闰年，2026-02-29 不存在 |\n| 非 USD | TX-09 | EUR 600，单独汇总，不计入 USD |\n| 小计错误 | TX-11 | 7×85=595，报告为 615，差 +20 |\n\n其余校验通过：TX-01 500、TX-02 720、TX-03 360、TX-04 475、TX-05 620、TX-07 660、TX-10 600、TX-12 −180（合法退款计入）、TX-13 650、TX-14 550。\n\nUSD 合计（修正后、去重、剔非法日期、剔 EUR）：\n500+720+360+475+620+660+600+595−180+650+550 = 5550\n\nANS: USD 5550 / EUR 600 / TX-05,TX-08,TX-09,TX-11",
+   "n_ans": 1
+  }
+ ]
+}
